@@ -1,0 +1,6 @@
+telethon==1.45.0
+google-genai==1.75.0
+colorama==0.4.6
+qrcode==8.2
+python-dotenv==1.2.4
+tzdata>=2024.1

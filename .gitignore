@@ -1,0 +1,20 @@
+# Секреты и конфигурация
+.env
+
+# Сессия Telegram и база данных состояния
+*.session
+*.session-journal
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.lock
+
+# Личный белый список контактов
+list.txt
+
+# Временные файлы и виртуальное окружение
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.tmp
